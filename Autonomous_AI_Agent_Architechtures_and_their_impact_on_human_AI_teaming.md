@@ -68,5 +68,8 @@ Looking at the Li. Et el.’s research and CoLMAgent’s performance we can conc
 
 Gao et al. (2025) challenges the idea that by using multiple agents system gets better reasoning. In their test they noticed that the performance gap between single and multi-agents became less noticeable when underlying language models got better. Multi-agent systems add complexity and runtime cost. They proposed a routing method between the single and multi-agent modes where user can choose whether send the task to single agent mode or multi-agent mode. This improved the accuracy from 1.1 to 12 percent and reduced the cost about 20% in their tested tasks. (p.1, para. 1).
 
-This suggests that choosing the number of agents depend on the task. If the task is complex and can be divided into separate parts and different agents can work on those problems and come up with a solution. Using Multiple-agents may add extra cost if the problem is not really complex and can be handled by a single agent with available information and tools
+This suggests that choosing the number of agents depend on the task. If the task is complex and can be divided into separate parts and different agents can work on those problems and come up with a solution. Using Multiple-agents may add extra cost if the problem is not really complex and can be handled by a single agent with available information and tools.
+
+ Multiple agents can be useful when their tasks are separable and distinct. If they repeat one another’s work or lose important details about the context, then their value falls. Gao et al.’s benchmark does not measure the system’s performance but not the human coordination but it challenged the idea that using multiple agents is always better approach.
+ 
 
