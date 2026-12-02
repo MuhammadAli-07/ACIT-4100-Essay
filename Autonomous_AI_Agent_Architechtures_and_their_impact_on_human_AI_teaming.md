@@ -74,4 +74,5 @@ This suggests that choosing the number of agents depend on the task. If the task
 
  Multiple agents can be useful when their tasks are separable and distinct. If they repeat one another’s work or lose important details about the context, then their value falls. Gao et al.’s benchmark does not measure the system’s performance but not the human coordination but it challenged the idea that using multiple agents is always better approach.
 
+When Aster uses multiple agents, it should keep the Mira informed about which specialist made what decision and how is the information flowing in the system. It should not hide it when there is a conflict between the answers of two specialists just to provide a single neat confident answer. If one agent suspects a blocked filter and other suspects faulty sensor, that disagreement in their information may help Mira to inspect something before taking an action. In this sense, an architecture’s most important contribution may be not that it removes the human from complexity, but arranging that information so that human can understand it and decide what to do.
 
